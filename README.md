@@ -1,6 +1,23 @@
 # 四君子 · Four gentlemen
 
-DeepSeek Harness 的 Web UI 主题：梅、兰、竹、菊四套中式皮肤，配色、纹样、字体、印色各自成套。
+DeepSeek Harness Desktop 四君子中式意境主题，梅兰竹菊四套中式皮肤，配色、纹样、字体、印色各自成套。
+
+## 预览
+
+同一块界面换成四套皮肤，点图可看原尺寸。
+
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="assets/screenshot-mei.jpg"><img src="assets/screenshot-mei.jpg" width="100%" alt="梅"></a><br><sub>梅 · 纸白底，朱砂标位</sub></td>
+    <td align="center" width="50%"><a href="assets/screenshot-lan.jpg"><img src="assets/screenshot-lan.jpg" width="100%" alt="兰"></a><br><sub>兰 · 幽绿底，兰叶绿标位</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="assets/screenshot-zhu.jpg"><img src="assets/screenshot-zhu.jpg" width="100%" alt="竹"></a><br><sub>竹 · 天青底，釉青标位</sub></td>
+    <td align="center" width="50%"><a href="assets/screenshot-ju.jpg"><img src="assets/screenshot-ju.jpg" width="100%" alt="菊"></a><br><sub>菊 · 绢褐底，泥金标位</sub></td>
+  </tr>
+</table>
+
+四套配色的色卡对照：
 
 ![四君子：梅、兰、竹、菊四套皮肤](docs/preview.svg)
 
