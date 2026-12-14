@@ -1,0 +1,14 @@
+name: dsh-theme-four-gentlemen
+url: https://github.com/lixinyue1218/dsh-theme-four-gentlemen
+category: theme
+description:
+  en: >-
+    Chinese ink themes for the DeepSeek Harness Web UI — plum, orchid, bamboo and chrysanthemum,
+    each with its own palette, paper ground, background art, type pairing and seal colour.
+    It adds a "四君子" settings section for the theme, separate body/control/heading fonts, and toggles
+    for the texture, background art, a vertical lunar colophon and a spare seal.
+    Dark mode carries its own accent colours, and code highlighting follows the active theme.
+  zh: >-
+    为 DeepSeek Harness 网页界面换上梅、兰、竹、菊四套中式皮肤，配色、纸纹、背景图、字体搭配与印色各自成套。
+    设置里新增「四君子」一栏：切换四套主题，分别给正文、控件、标题选字体，并开关底纹、背景图、
+    右上角竖排干支农历题款与右下角闲章。深色模式有单独的强调色，代码高亮也随主题收色。
