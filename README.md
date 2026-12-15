@@ -35,6 +35,7 @@ DeepSeek Harness Desktop 四君子中式意境主题，梅兰竹菊四套中式�
 1.DSH-插件
 点击【添加插件】
 粘贴仓库地址：https://github.com/lixinyue1218/dsh-theme-four-gentlemen
+或输入：@lixinyue1218/dsh-theme-four-gentlemen
 确认安装即可。
 
 2.让agent帮你安装
