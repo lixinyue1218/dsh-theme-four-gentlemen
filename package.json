@@ -2,7 +2,7 @@
   "name": "@lixinyue1218/dsh-theme-four-gentlemen",
   "version": "2.2.0",
   "type": "module",
-  "description": "Chinese four-gentlemen (梅兰竹菊) themes for DeepSeek Harness Desktop: per-theme palette, ground, background art, type pairing, lunar colophon and spare seal, plus dark-mode accents and an ink palette for code highlighting.",
+  "description": "Chinese four-gentlemen (梅兰竹菊) themes for DeepSeek Harness Desktop: four palettes, paper texture, background art, per-role fonts, lunar colophon and spare seal.",
   "keywords": [
     "dsh",
     "dsh-plugin",
