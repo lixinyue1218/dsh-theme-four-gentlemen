@@ -5,8 +5,8 @@
     "zh-cn": "四君子主题"
   },
   "description": {
-    "en": "Chinese four-gentlemen (梅兰竹菊) themes for DeepSeek Harness Desktop.",
-    "zh-cn": "DeepSeek Harness 四君子中式意境主题。"
+    "en": "Chinese ink themes for DeepSeek Harness Desktop.",
+    "zh-cn": "DeepSeek Harness Desktop 的中式主题：梅、兰、竹、菊。"
   },
   "metadata": {
     "categories": {
@@ -26,8 +26,8 @@
         "zh-cn": "四君子"
       },
       "description": {
-        "en": "Plum, orchid, bamboo and chrysanthemum themes: per-theme palette, ground, background art, type pairing, lunar colophon and spare seal, with dark-mode accents.",
-        "zh-cn": "梅兰竹菊四款中式皮肤：配色、纹样、背景图、字体搭配、竖排题款与闲章，深浅两套。"
+        "en": "Plum, orchid, bamboo and chrysanthemum themes, each with its own palette, paper texture, fonts and seal.",
+        "zh-cn": "梅兰竹菊四套中式主题，配色、纸纹、字体与印色各自成套。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkZvdXIgZ2VudGxlbWVuIj4KICA8cmVjdCB4PSI3IiB5PSI3IiB3aWR0aD0iMjIiIGhlaWdodD0iMjIiIHJ4PSI0IiBmaWxsPSIjQTY0MDJDIi8+CiAgPHJlY3QgeD0iOC43IiB5PSI4LjciIHdpZHRoPSIxOC42IiBoZWlnaHQ9IjE4LjYiIHJ4PSIyLjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZCRjdFRiIgc3Ryb2tlLW9wYWNpdHk9IjAuNDIiIHN0cm9rZS13aWR0aD0iMC44Ii8+CiAgPGcgZmlsbD0iI0ZCRjdFRiI+CiAgICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjEzLjgiIHI9IjIuOSIvPgogICAgPGNpcmNsZSBjeD0iMjEuOTkiIGN5PSIxNi43IiByPSIyLjkiLz4KICAgIDxjaXJjbGUgY3g9IjIwLjQ3IiBjeT0iMjEuNCIgcj0iMi45Ii8+CiAgICA8Y2lyY2xlIGN4PSIxNS41MyIgY3k9IjIxLjQiIHI9IjIuOSIvPgogICAgPGNpcmNsZSBjeD0iMTQuMDEiIGN5PSIxNi43IiByPSIyLjkiLz4KICA8L2c+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxOCIgcj0iMS41IiBmaWxsPSIjQTY0MDJDIi8+Cjwvc3ZnPgo=",
       "author": "lixinyue1218",
@@ -51,11 +51,9 @@
       "versions": [
         {
           "version": "2.2.0",
-          "publishTimestamp": 1797242125,
+          "publishTimestamp": 1797304185,
           "source": {
-            "type": "git",
-            "url": "https://github.com/lixinyue1218/dsh-theme-four-gentlemen",
-            "commit": "84f2311aa4d309409c784c3739399021169faf10"
+            "type": "npm"
           },
           "engines": {
             "dsh": "^0.3.0-rc.1"
