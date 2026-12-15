@@ -32,18 +32,17 @@ DeepSeek Harness Desktop 四君子中式意境主题，梅兰竹菊四套中式�
 
 ## 安装
 
-要求 DSH `^0.3.0-rc.1`。
+1.DSH-插件
+点击【添加插件】
+粘贴仓库地址：https://github.com/lixinyue1218/dsh-theme-four-gentlemen
+确认安装即可。
 
+2.让agent帮你安装
 在 DSH 里让 agent 执行（或直接用它给的 install 参数）：
 
 ```
 plugin_manager install_bundle  target=@lixinyue1218/dsh-theme-four-gentlemen
 ```
-
-也可以从索引装（`index.json` 在本仓库根）：
-
-1. 设置 →「发现」→ 添加索引源：`git+https://github.com/lixinyue1218/dsh-theme-four-gentlemen.git`
-2. 找到「四君子」→ 安装
 
 装好之后在 **设置 → 四君子** 里切主题、挑字体、开关底纹/背景图/题款/闲章。
 
