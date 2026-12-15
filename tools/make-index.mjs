@@ -65,8 +65,8 @@ const index = {
   format: 1,
   title: { en: 'Four gentlemen themes', 'zh-cn': '四君子主题' },
   description: {
-    en: 'Chinese ink themes for the DeepSeek Harness Web UI.',
-    'zh-cn': 'DeepSeek Harness 的中式主题：梅、兰、竹、菊。',
+    en: 'Chinese ink themes for DeepSeek Harness Desktop.',
+    'zh-cn': 'DeepSeek Harness Desktop 的中式主题：梅、兰、竹、菊。',
   },
   metadata: {
     categories: { 'ui-theme': { title: { en: 'Themes', 'zh-cn': '主题' } } },
@@ -76,8 +76,8 @@ const index = {
       name: manifest.name,
       title: { en: 'Four gentlemen', 'zh-cn': '四君子' },
       description: {
-        en: 'Plum, orchid, bamboo and chrysanthemum themes: per-theme palette, ground, background art, type pairing, lunar colophon and spare seal, with dark-mode accents.',
-        'zh-cn': '梅兰竹菊四款中式皮肤：配色、纹样、背景图、字体搭配、竖排题款与闲章，深浅两套。',
+        en: 'Plum, orchid, bamboo and chrysanthemum themes, each with its own palette, paper texture, fonts and seal.',
+        'zh-cn': '梅兰竹菊四套中式主题，配色、纸纹、字体与印色各自成套。',
       },
       icon,
       author: 'lixinyue1218',
