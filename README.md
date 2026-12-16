@@ -32,20 +32,23 @@ DeepSeek Harness Desktop 四君子中式意境主题，梅兰竹菊四套中式�
 
 ## 安装
 
-1.DSH-插件
-点击【添加插件】
-粘贴仓库地址：https://github.com/lixinyue1218/dsh-theme-four-gentlemen
-或输入：@lixinyue1218/dsh-theme-four-gentlemen
-确认安装即可。
+命令行安装（包已发布到 npm）：
 
-2.让agent帮你安装
-在 DSH 里让 agent 执行（或直接用它给的 install 参数）：
+```bash
+dsh plugin --profile web add @lixinyue1218/dsh-theme-four-gentlemen
+```
 
-```
-plugin_manager install_bundle  target=@lixinyue1218/dsh-theme-four-gentlemen
-```
+或者在 DSH 里操作：
+
+1. **插件 → 添加插件**：粘贴仓库地址 `https://github.com/lixinyue1218/dsh-theme-four-gentlemen`，或输入 `@lixinyue1218/dsh-theme-four-gentlemen`，确认安装。
+2. **让 agent 安装**：在对话里让 agent 执行 `plugin_manager install_bundle target=@lixinyue1218/dsh-theme-four-gentlemen`。
 
 装好之后在 **设置 → 四君子** 里切主题、挑字体、开关底纹/背景图/题款/闲章。
+
+## 兼容性与权限
+
+- 面向 DeepSeek Harness Desktop（`engines.dsh: ^0.3.0-rc.1`，0.3.x），运行在桌面端 Web UI 的浏览器进程内，无原生依赖。
+- 不发起网络请求，不读写用户文件；只在浏览器 `localStorage` 的 `dsh.paper-ink.v1` 键里保存当前主题与字体偏好。
 
 ## 里面有什么
 
@@ -61,6 +64,12 @@ plugin_manager install_bundle  target=@lixinyue1218/dsh-theme-four-gentlemen
 - 左上角品牌字标是 Harness 内嵌的 SVG，改不了字体。
 - 题款固定在右上角，打开右侧栏时可能压住栏内内容，可以关掉。
 - 收编第三方插件配色用的是对方自己的类名，对方改结构时可能失效（失效只是回到原配色）。
+
+## 收录声明
+
+This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库并展示插件信息。
 
 ## 许可
 
